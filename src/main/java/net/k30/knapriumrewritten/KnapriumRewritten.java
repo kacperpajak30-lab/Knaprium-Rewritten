@@ -1,5 +1,6 @@
 package net.k30.knapriumrewritten;
 
+import net.k30.knapriumrewritten.item.ModItems;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -41,6 +42,7 @@ public class KnapriumRewritten {
 
         NeoForge.EVENT_BUS.register(this);
 
+        ModItems.register(modEventBus);
 
         modEventBus.addListener(this::addCreative);
 
@@ -54,7 +56,10 @@ public class KnapriumRewritten {
 
     // Add the example block item to the building blocks tab
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
-
+        if(event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
+            event.accept(ModItems.KNAPRIUMESSENCE);
+            event.accept(ModItems.KNAPRIUMINGOT);
+        }
     }
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call
