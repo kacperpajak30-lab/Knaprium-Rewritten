@@ -4,5 +4,8 @@
 
 
   "block.knapriumrewritten.knaprium_block": "Block of Knaprium",
-  "block.knapriumrewritten.refining_crystal_ore": "Refining Crystal Ore"
+  "block.knapriumrewritten.refining_crystal_ore": "Refining Crystal Ore",
+
+  "creativetab.knapriumrewritten.Knaprium Rewritten": "Knaprium Rewritten"
+
 }

@@ -1,6 +1,7 @@
 package net.k30.knapriumrewritten;
 
 import net.k30.knapriumrewritten.block.ModBlocks;
+import net.k30.knapriumrewritten.item.ModCreativeModeTabs;
 import net.k30.knapriumrewritten.item.ModItems;
 import org.slf4j.Logger;
 
@@ -43,6 +44,8 @@ public class KnapriumRewritten {
 
         NeoForge.EVENT_BUS.register(this);
 
+        ModCreativeModeTabs.register(modEventBus);
+
         ModItems.register(modEventBus);
         ModBlocks.register(modEventBus);
 
@@ -59,12 +62,7 @@ public class KnapriumRewritten {
     // Add the example block item to the building blocks tab
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
         if(event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
-            event.accept(ModItems.KNAPRIUMESSENCE);
-            event.accept(ModItems.KNAPRIUMINGOT);
-        }
-        if(event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
-            event.accept(ModBlocks.KNAPRIUM_BLOCK);
-            event.accept(ModBlocks.REFINING_CRYSTAL_ORE);
+
         }
     }
 
