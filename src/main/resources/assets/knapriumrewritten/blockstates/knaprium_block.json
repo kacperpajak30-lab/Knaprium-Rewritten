@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "knapriumrewritten:block/knaprium_block"
+    }
+  }
+}

@@ -1,4 +1,8 @@
 {
   "item.knapriumrewritten.knapriumessence": "Knaprium Essence",
-  "item.knapriumrewritten.knapriumingot": "Knaprium Ingot"
+  "item.knapriumrewritten.knapriumingot": "Knaprium Ingot",
+
+
+  "block.knapriumrewritten.knaprium_block": "Block of Knaprium",
+  "block.knapriumrewritten.refining_crystal_ore": "Refining Crystal Ore"
 }
